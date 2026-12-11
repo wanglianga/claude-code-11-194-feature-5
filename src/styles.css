@@ -84,6 +84,17 @@ select {
   min-width: 260px;
 }
 
+.app-header-link {
+  font-size: 0.82rem;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.app-header-link:hover {
+  text-decoration: underline;
+}
+
 /* ---------- 工具栏 ---------- */
 
 .toolbar {

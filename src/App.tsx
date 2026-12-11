@@ -296,6 +296,9 @@ export default function App() {
     <div className="app">
       <header className="app-header">
         <h1>织造工坊试织校样台</h1>
+        <a className="app-header-link" href="./calibrate/">
+          织尺校准 →
+        </a>
         <p className="subtitle">
           A、B 为同款号的两次试织，每批 12 张 640×480 格织样；坐标以织样记录左上角 (0,0) 为准，反面已按右翻规则左右还原。
         </p>

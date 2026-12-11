@@ -1,0 +1,313 @@
+{
+  "generatedAt": "2026-12-11T17:13:48.026Z",
+  "conditions": {
+    "viewport": {
+      "width": 800,
+      "height": 680
+    },
+    "cpuThrottlingRate": 4,
+    "networkThrottling": "校准页无外部数据请求，不做网络限速",
+    "browserExecutable": "/home/node/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell",
+    "playwright": "1.65.1"
+  },
+  "limits": {
+    "p95IntervalMs": 140,
+    "switchMs": 220
+  },
+  "summary": {
+    "firstOpen": {
+      "measured": 1991,
+      "kept": 13
+    },
+    "burst": {
+      "adjustments": 40,
+      "measuredPerFrame": 1991,
+      "keptMin": 13,
+      "keptMax": 14,
+      "p95IntervalMs": 53.60000000055879,
+      "maxIntervalMs": 58,
+      "maxActionPageMs": 27,
+      "maxActionNodeMs": 53
+    },
+    "session": {
+      "frames": 57,
+      "p95IntervalMs": 152.19999999925494,
+      "maxIntervalMs": 30173.299999999814,
+      "maxTotalMs": 37.200000000186265
+    },
+    "switchTimings": [
+      {
+        "step": "unit",
+        "value": "cm",
+        "elapsed": 10,
+        "nodeElapsed": 24,
+        "ok": true
+      },
+      {
+        "step": "face",
+        "value": "back",
+        "elapsed": 12,
+        "nodeElapsed": 24,
+        "ok": true
+      },
+      {
+        "step": "position",
+        "value": "far",
+        "elapsed": 11,
+        "nodeElapsed": 31,
+        "ok": true
+      },
+      {
+        "step": "unit",
+        "value": "mm",
+        "elapsed": 8,
+        "nodeElapsed": 27,
+        "ok": true
+      },
+      {
+        "step": "face",
+        "value": "front",
+        "elapsed": 9,
+        "nodeElapsed": 26,
+        "ok": true
+      },
+      {
+        "step": "position",
+        "value": "near",
+        "elapsed": 8,
+        "nodeElapsed": 30,
+        "ok": true
+      }
+    ],
+    "confirmations": 2
+  },
+  "checks": [
+    {
+      "name": "冷开后近点正面毫米标尺完整上屏",
+      "pass": true,
+      "detail": "{\"coldOpenMs\":496,\"coldData\":{\"ready\":\"1\",\"frameKey\":\"near:front:mm:100\",\"position\":\"near\",\"face\":\"front\",\"unit\":\"mm\",\"adjust\":\"100\",\"separated\":\"1\",\"measured\":\"1991\",\"kept\":\"13\",\"datumPx\":\"360\",\"readingMm\":\"26.000000\"}}"
+    },
+    {
+      "name": "近点读数 = 26.0 mm（独立复算校准公式）",
+      "pass": true,
+      "detail": "{\"statusText\":\"26.0 mm\",\"readingMm\":\"26.000000\",\"expected\":26}"
+    },
+    {
+      "name": "近点三处强制标签（两基准+读数）位置/文本正确",
+      "pass": true,
+      "detail": "{\"forcedOk\":true,\"positionsOk\":true,\"inBounds\":true,\"noCover\":true,\"firstBad\":null,\"directionOk\":true,\"forcedCount\":3,\"kept\":13}"
+    },
+    {
+      "name": "近点标签均在画布内且普通刻度不互相盖住",
+      "pass": true,
+      "detail": "{\"firstBad\":null,\"kept\":13}"
+    },
+    {
+      "name": "正面读数方向随源尺坐标向右增大",
+      "pass": true,
+      "detail": "{\"kept\":13}"
+    },
+    {
+      "name": "两基准投影像素距离 = 360 px",
+      "pass": true,
+      "detail": "{\"datumPx\":\"360\"}"
+    },
+    {
+      "name": "主线像素贴合布面（y=63 全线为尺线色）",
+      "pass": true,
+      "detail": "[{\"x\":8,\"rgba\":[55,75,107,255]},{\"x\":120,\"rgba\":[55,75,107,255]},{\"x\":360,\"rgba\":[55,75,107,255]},{\"x\":600,\"rgba\":[55,75,107,255]},{\"x\":712,\"rgba\":[55,75,107,255]}]"
+    },
+    {
+      "name": "布面竖纹已绘制（非底衬色）",
+      "pass": true,
+      "detail": "[{\"x\":8,\"rgba\":[211,190,157,255]},{\"x\":120,\"rgba\":[211,190,157,255]},{\"x\":360,\"rgba\":[188,163,132,255]},{\"x\":600,\"rgba\":[211,190,157,255]},{\"x\":712,\"rgba\":[211,190,157,255]}]"
+    },
+    {
+      "name": "首开重新测量标签数 = 1991（全候选，无跨帧复用）",
+      "pass": true,
+      "detail": "{\"measured\":1991,\"kept\":13}"
+    },
+    {
+      "name": "首开保留标签尺寸数 > 0 且 ≤ 候选数",
+      "pass": true,
+      "detail": "{\"measured\":1991,\"kept\":13}"
+    },
+    {
+      "name": "40 次间距调节全部在 220ms 内完成对应帧",
+      "pass": true,
+      "detail": "{\"over220\":0,\"frames\":40,\"maxElapsed\":27}"
+    },
+    {
+      "name": "连续画面更新间隔 P95 ≤ 140ms",
+      "pass": true,
+      "detail": "{\"p95Ms\":53.60000000055879,\"maxMs\":58,\"samples\":39,\"limitMs\":140}"
+    },
+    {
+      "name": "反复调节时每帧重新测量标签数恒定 = 1991",
+      "pass": true,
+      "detail": "{\"unique\":[1991]}"
+    },
+    {
+      "name": "反复调节时保留标签尺寸数始终 > 0",
+      "pass": true,
+      "detail": "{\"minKept\":13,\"maxKept\":14}"
+    },
+    {
+      "name": "调节后读数按实测间距线性换算",
+      "pass": true,
+      "detail": "{\"lastAdjust\":47,\"readingMm\":\"12.220000\",\"expected\":12.219999999999999}"
+    },
+    {
+      "name": "间距为 0 时两基准重合：确认停用、状态提示、无标尺标签",
+      "pass": true,
+      "detail": "{\"confirmDisabled\":true,\"zeroStatus\":\"两基准重合\",\"labels\":0,\"separated\":\"0\"}"
+    },
+    {
+      "name": "重合态点击确认不产生记录",
+      "pass": true,
+      "detail": "{\"beforeCount\":0,\"afterCount\":0}"
+    },
+    {
+      "name": "重合态移除尺线但布面仍在",
+      "pass": true,
+      "detail": "{\"lineGone\":true,\"clothStill\":true}"
+    },
+    {
+      "name": "切换 unit=cm 后 220ms 内完整标尺上屏",
+      "pass": true,
+      "detail": "{\"pageMs\":10,\"nodeMs\":24,\"key\":\"near:front:cm:100\"}"
+    },
+    {
+      "name": "near/front/cm 读数与标签布局正确",
+      "pass": true,
+      "detail": "{\"status\":\"2.60 cm\",\"mm\":26,\"validation\":{\"forcedOk\":true,\"positionsOk\":true,\"inBounds\":true,\"noCover\":true,\"firstBad\":null,\"directionOk\":true,\"forcedCount\":3,\"kept\":13}}"
+    },
+    {
+      "name": "正面读数方向",
+      "pass": true,
+      "detail": "{\"face\":\"front\"}"
+    },
+    {
+      "name": "切换 face=back 后 220ms 内完整标尺上屏",
+      "pass": true,
+      "detail": "{\"pageMs\":12,\"nodeMs\":24,\"key\":\"near:back:cm:100\"}"
+    },
+    {
+      "name": "near/back/cm 读数与标签布局正确",
+      "pass": true,
+      "detail": "{\"status\":\"2.60 cm\",\"mm\":26,\"validation\":{\"forcedOk\":true,\"positionsOk\":true,\"inBounds\":true,\"noCover\":true,\"firstBad\":null,\"directionOk\":true,\"forcedCount\":3,\"kept\":13}}"
+    },
+    {
+      "name": "反面镜像读数方向（源尺增大→px 减小）",
+      "pass": true,
+      "detail": "{\"face\":\"back\"}"
+    },
+    {
+      "name": "切换 position=far 后 220ms 内完整标尺上屏",
+      "pass": true,
+      "detail": "{\"pageMs\":11,\"nodeMs\":31,\"key\":\"far:back:cm:100\"}"
+    },
+    {
+      "name": "far/back/cm 读数与标签布局正确",
+      "pass": true,
+      "detail": "{\"status\":\"3.30 cm\",\"mm\":32.97058823529412,\"validation\":{\"forcedOk\":true,\"positionsOk\":true,\"inBounds\":true,\"noCover\":true,\"firstBad\":null,\"directionOk\":true,\"forcedCount\":3,\"kept\":13}}"
+    },
+    {
+      "name": "反面镜像读数方向（源尺增大→px 减小）",
+      "pass": true,
+      "detail": "{\"face\":\"back\"}"
+    },
+    {
+      "name": "切换 unit=mm 后 220ms 内完整标尺上屏",
+      "pass": true,
+      "detail": "{\"pageMs\":8,\"nodeMs\":27,\"key\":\"far:back:mm:100\"}"
+    },
+    {
+      "name": "far/back/mm 读数与标签布局正确",
+      "pass": true,
+      "detail": "{\"status\":\"33.0 mm\",\"mm\":32.97058823529412,\"validation\":{\"forcedOk\":true,\"positionsOk\":true,\"inBounds\":true,\"noCover\":true,\"firstBad\":null,\"directionOk\":true,\"forcedCount\":3,\"kept\":13}}"
+    },
+    {
+      "name": "反面镜像读数方向（源尺增大→px 减小）",
+      "pass": true,
+      "detail": "{\"face\":\"back\"}"
+    },
+    {
+      "name": "切换 face=front 后 220ms 内完整标尺上屏",
+      "pass": true,
+      "detail": "{\"pageMs\":9,\"nodeMs\":26,\"key\":\"far:front:mm:100\"}"
+    },
+    {
+      "name": "far/front/mm 读数与标签布局正确",
+      "pass": true,
+      "detail": "{\"status\":\"33.0 mm\",\"mm\":32.97058823529412,\"validation\":{\"forcedOk\":true,\"positionsOk\":true,\"inBounds\":true,\"noCover\":true,\"firstBad\":null,\"directionOk\":true,\"forcedCount\":3,\"kept\":13}}"
+    },
+    {
+      "name": "正面读数方向",
+      "pass": true,
+      "detail": "{\"face\":\"front\"}"
+    },
+    {
+      "name": "切换 position=near 后 220ms 内完整标尺上屏",
+      "pass": true,
+      "detail": "{\"pageMs\":8,\"nodeMs\":30,\"key\":\"near:front:mm:100\"}"
+    },
+    {
+      "name": "near/front/mm 读数与标签布局正确",
+      "pass": true,
+      "detail": "{\"status\":\"26.0 mm\",\"mm\":26,\"validation\":{\"forcedOk\":true,\"positionsOk\":true,\"inBounds\":true,\"noCover\":true,\"firstBad\":null,\"directionOk\":true,\"forcedCount\":3,\"kept\":13}}"
+    },
+    {
+      "name": "正面读数方向",
+      "pass": true,
+      "detail": "{\"face\":\"front\"}"
+    },
+    {
+      "name": "同一物理点换单位只变显示（毫米值不变，文本换成 cm）",
+      "pass": true,
+      "detail": "{\"cmStatus\":\"2.60 cm\",\"readingMm\":\"26.000000\"}"
+    },
+    {
+      "name": "换面后零点与读数方向按反面规则镜像（180/540 互换，读数 280）",
+      "pass": true,
+      "detail": "{\"startPx\":540,\"endPx\":180,\"readingPx\":280}"
+    },
+    {
+      "name": "远点毫米读数 = 33.0 mm",
+      "pass": true,
+      "detail": "{\"farStatusMm\":\"33.0 mm\",\"farMm\":32.97058823529412}"
+    },
+    {
+      "name": "远点厘米读数 = 3.30 cm 且毫米值仍为 32.970588…",
+      "pass": true,
+      "detail": "{\"farStatusCm\":\"3.30 cm\",\"readingMm\":\"32.970588\"}"
+    },
+    {
+      "name": "两次确认写入指标单例（远点 + 近点）",
+      "pass": true,
+      "detail": "{\"count\":2}"
+    },
+    {
+      "name": "localStorage weave-gauge 记录字段与校准值正确",
+      "pass": true,
+      "detail": "{\"stored\":[{\"position\":\"far\",\"face\":\"front\",\"back\":false,\"physical\":9385,\"mm\":32.97058823529412,\"unit\":\"mm\",\"adjust\":100,\"at\":1797009227605},{\"position\":\"near\",\"face\":\"front\",\"back\":false,\"physical\":1680,\"mm\":26,\"unit\":\"mm\",\"adjust\":100,\"at\":1797009227740}]}"
+    },
+    {
+      "name": "确认记录列表渲染 2 条",
+      "pass": true,
+      "detail": "{\"receiptItems\":2}"
+    },
+    {
+      "name": "刷新后确认记录从 localStorage 恢复",
+      "pass": true,
+      "detail": "{\"stored\":2,\"items\":2,\"receipt\":\"[{\\\"position\\\":\\\"far\\\",\\\"face\\\":\\\"front\\\",\\\"back\\\":false,\\\"physical\\\":9385,\\\"mm\\\":32.97058823529412,\\\"unit\\\":\\\"mm\\\",\\\"adjust\\\":100,\\\"at\\\":1797009227605},{\\\"position\\\":\\\"near\\\",\\\"face\\\":\\\"front\\\",\\\"back\\\":false,\\\"physical\\\":1680,\\\"mm\\\":26,\\\"unit\\\":\\\"mm\\\",\\\"adjust\\\":100,\\\"at\\\":1797009227740}]\"}"
+    },
+    {
+      "name": "全程无未捕获页面错误或 console.error",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "pageErrors": [],
+  "allPass": true
+}
